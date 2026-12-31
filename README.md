@@ -49,6 +49,8 @@ Measured on 2026-12-30 through the GMI Cloud API. Median seconds is request to f
 
 GPT Image 2.6 is billed by tokens, so quality and size change the price per image. The table uses this project's settings (medium quality, 1536x864). Check the [GMI Cloud Model Hub](https://console.gmicloud.ai/user-console/ie/model-hub) for current prices.
 
+Also on Hugging Face: [hanslin/ai-image-model-comparison](https://huggingface.co/datasets/hanslin/ai-image-model-comparison)
+
 ## What is in this repo
 
 | Path | What it holds |

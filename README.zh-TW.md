@@ -21,6 +21,8 @@
 
 GPT Image 2.6 按 token 計費，畫質與尺寸會影響每張價格，表中是本專案的設定（medium 畫質，1536x864），最新價格以 [GMI Cloud Model Hub](https://console.gmicloud.ai/user-console/ie/model-hub) 為準。
 
+Hugging Face 上也有同一份資料：[hanslin/ai-image-model-comparison](https://huggingface.co/datasets/hanslin/ai-image-model-comparison)
+
 ## 資料內容
 
 | 檔案 | 內容 |

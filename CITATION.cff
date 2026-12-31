@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it."
+title: "AI Image Model Comparison: same prompt, 6 models, 1080 images"
+authors:
+  - family-names: Lin
+    given-names: Hans
+url: "https://prompt.aieo.tw/"
+date-released: 2026-12-31
+license: CC-BY-4.0

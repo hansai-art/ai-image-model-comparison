@@ -1,0 +1,99 @@
+{
+  "measured_on": "2026-12-30",
+  "platform": "GMI Cloud",
+  "note": "median_seconds is request-to-image time including queueing; success_rate is finished images over requests",
+  "models": [
+    {
+      "key": "main",
+      "id": "gemini-2.5-flash-image",
+      "name": "Gemini 2.5 Flash Image",
+      "maker": "Google",
+      "price_usd_per_image": 0.0387,
+      "median_seconds": 6,
+      "success_rate": 1,
+      "requests": 394,
+      "payload": {
+        "aspect_ratio": "16:9"
+      },
+      "page": "https://prompt.aieo.tw/models/gemini-2-5-flash-image/"
+    },
+    {
+      "key": "nb3",
+      "id": "gemini-nano-banana-3",
+      "name": "Nano Banana 3",
+      "maker": "Google",
+      "price_usd_per_image": 0.041,
+      "median_seconds": 16,
+      "success_rate": 0.9887,
+      "requests": 442,
+      "payload": {
+        "aspect_ratio": "16:9",
+        "image_size": "1K",
+        "thinking": "medium"
+      },
+      "page": "https://prompt.aieo.tw/models/nano-banana-3/"
+    },
+    {
+      "key": "gpt26s",
+      "id": "gpt-image-2.6-sunburst-generate",
+      "name": "GPT Image 2.6 Sunburst",
+      "maker": "OpenAI",
+      "price_usd_per_image": 0.034,
+      "median_seconds": 25,
+      "success_rate": 0.997,
+      "requests": 337,
+      "payload": {
+        "size": "1536x864",
+        "quality": "medium",
+        "n": 1,
+        "output_format": "png"
+      },
+      "page": "https://prompt.aieo.tw/models/gpt-image-2-6-sunburst/"
+    },
+    {
+      "key": "gpt26f",
+      "id": "gpt-image-2.6-flare-generate",
+      "name": "GPT Image 2.6 Flare",
+      "maker": "OpenAI",
+      "price_usd_per_image": 0.034,
+      "median_seconds": 14,
+      "success_rate": 1,
+      "requests": 336,
+      "payload": {
+        "size": "1536x864",
+        "quality": "medium",
+        "n": 1,
+        "output_format": "png"
+      },
+      "page": "https://prompt.aieo.tw/models/gpt-image-2-6-flare/"
+    },
+    {
+      "key": "hy35",
+      "id": "hy-image-v3.5-preview",
+      "name": "HunyuanImage 3.5",
+      "maker": "Tencent",
+      "price_usd_per_image": 0.024,
+      "median_seconds": 18,
+      "success_rate": 1,
+      "requests": 336,
+      "payload": {
+        "size": "1920x1080"
+      },
+      "page": "https://prompt.aieo.tw/models/hunyuan-image-3-5/"
+    },
+    {
+      "key": "luma11",
+      "id": "luma-uni-1.1",
+      "name": "Luma Uni-1.1",
+      "maker": "Luma",
+      "price_usd_per_image": 0.0404,
+      "median_seconds": 46.5,
+      "success_rate": 0.9825,
+      "requests": 342,
+      "payload": {
+        "aspect_ratio": "16:9"
+      },
+      "page": "https://prompt.aieo.tw/models/luma-uni-1-1/"
+    }
+  ]
+}
